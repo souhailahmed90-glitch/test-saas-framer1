@@ -1,0 +1,73 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+
+[[redirects]]
+  from = "/gallery"
+  to = "/gallery/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/work"
+  to = "/work/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/work/sonder-goods"
+  to = "/work/sonder-goods/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/work/halo-wear"
+  to = "/work/halo-wear/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/work/lucent-lab"
+  to = "/work/lucent-lab/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/work/arc-bloom"
+  to = "/work/arc-bloom/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/work/atelier-nara"
+  to = "/work/atelier-nara/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/article/gregory-lalle"
+  to = "/article/gregory-lalle/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/article/clive-willow"
+  to = "/article/clive-willow/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/article/raven-claw"
+  to = "/article/raven-claw/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/article/clay-nicolas"
+  to = "/article/clay-nicolas/index.html"
+  status = 200
